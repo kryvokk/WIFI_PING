@@ -1,8 +1,7 @@
-module go_ping
+module github.com/kryvokk/WIFI_PING
 
 go 1.27.4
 
-require (
-	github.com/google/gopacket v1.1.19 // indirect
-	golang.org/x/sys v0.0.0-20190412213103-97732733099d // indirect
-)
+require github.com/google/gopacket v1.1.19
+
+require golang.org/x/sys v0.0.0-20190412213103-97732733099d // indirect

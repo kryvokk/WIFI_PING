@@ -13,7 +13,7 @@ import (
 func main() {
 	targetIP := "192.168.0.1"
 	targetPort := 80
-	iface := "wlan0"
+	iface := "wlp1s0"
 
 	// MAC роутера (из ip neigh)
 	dstMAC, err := net.ParseMAC("02:10:18:4e:e6:dc")
